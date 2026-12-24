@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Leyder Arriaga</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Accountant in Colombia. Prepaid and health insurance close with AI drafting and human approval, with files to open and check.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0f0d,#eef7f2);--g:light-dark(#00a86b,#006b45);--p:light-dark(#ffd6e0,#4a1f2c);--line:light-dark(#0b0f0d,#5d7a6c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",Arial,sans-serif}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.band{padding:clamp(28px,4.5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2{line-height:1.08;margin:0 0 16px;font-weight:800;text-wrap:balance}h1{font-size:clamp(33px,4.4vw,52px)}h2{font-size:clamp(26px,3vw,36px)}
+h3{margin:0 0 4px;font-size:18px}p{max-width:66ch;margin:0 0 14px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.g{background:var(--g);color:light-dark(#04140d,#eef7f2)}.p{background:var(--p)}
+.top>div{padding:clamp(28px,4.5vw,64px) max(4vw,16px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row b{text-align:right;font-variant-numeric:tabular-nums}.bar{grid-column:1/-1;height:9px;background:var(--ink)}.t .bar{background:var(--g)}
+.sum{font-weight:800;font-size:17px}
+.btn{display:inline-block;padding:12px 18px;margin:6px 8px 0 0;border:2px solid currentColor;font-weight:600;text-decoration:none}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:26px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.n{font-size:clamp(32px,4vw,48px);font-weight:800;line-height:1}
+small{font-size:14px}
+@media(max-width:820px){.top,.two{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header class="top"><div class="g">
+<p><strong>Leyder Arriaga</strong><br>Accountant, Contador Público (Colombia)</p>
+<h1>The schedule agreed with the books. The insurance was still wrong.</h1>
+<p>This is a month-end close of prepaid expenses and health insurance. Claude prepares it and the accountant approves what gets booked. The company, people and amounts are invented.</p>
+<a class="btn" href="files/Prepaid_Health_Close_Oct2026.xlsx" download>Open the workbook</a><a class="btn" href="https://www.linkedin.com/in/leyder-enrique-arriaga-murillo-288b7a1b1">LinkedIn</a>
+</div><div class="p"><h2>From $52,900 to $38,190 in prepaid expenses</h2><div id="c"></div>
+<small>October 2026. Black went on hold until the accountant decided: the correction was approved, and the software still waits for its invoice.</small></div></header>
+<section class="band"><div class="in"><h2>What it found</h2><div class="four" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))">
+<div><div class="n">$2,100</div><h3>Wrong insurance term</h3>The policy was on the schedule at 24 months and the invoice says 12. For three months the balance agreed with the books, so only the invoice could show it.</div>
+<div><div class="n">$9,000</div><h3>Bills missing from the schedule</h3>Two software bills were in the books but not on the schedule. One has its invoice. The other one doesn't, so its $600 stays on hold.</div>
+<div><div class="n">$2,568</div><h3>Credit for a person who left</h3>The carrier billed two extra months. The credit goes to that person's department, in the open month.</div>
+</div></div></section>
+<section class="band p"><div class="in two"><div><h2>Health insurance: $8,003.00 by department</h2><p>The invoice is recalculated person by person and compared with the HR roster and the rate sheet. Sales is negative because of the credit.</p></div><div id="h"></div></div></section>
+<section class="band"><div class="in"><h2>Who decides</h2><div class="four">
+<div><h3>Prepare</h3>Claude reads the schedule, invoices and roster, and fills one input file.</div>
+<div><h3>Check</h3>The workbook runs 16 controls. Here 15 pass and one stays open, because there are entries on hold.</div>
+<div><h3>Approve</h3>The accountant marks each entry and signs. Without a signature there is no import file.</div>
+<div><h3>Import</h3>Only approved entries go to the QuickBooks file. The rest goes to a pending list.</div></div>
+<p style="margin-top:28px"><a class="btn" href="files/QBO_Import_JE-1026_READY.csv" download>Import file</a><a class="btn" href="files/QBO_Import_JE-1026-COR_RELEASED.csv" download>Approved correction</a><a class="btn" href="files/Pending_List.xlsx" download>Pending list</a></p></div></section>
+<section class="band p"><div class="in two">
+<div><h2>What it does not do</h2><p>I built it with Claude and it has been tested on practice data only. A separate script recalculated the amounts of this example and they matched. The approval you see in the workbook is an example. It does not post in QuickBooks, and the file has not been imported there.</p></div>
+<div><h2>My background</h2><p>I was Senior Accounting Officer for the Americas in an international company. I owned the close of two entities, Brazil and Peru: 19 monthly closes and 2 year-end closes. I also have a master's in Data Science for Business.</p><p>I work remotely from Colombia, in US Eastern hours.</p></div>
+</div></section>
+<footer class="band g"><div class="in"><h2>Do you want me to walk you through it?</h2><a class="btn" href="https://www.linkedin.com/in/leyder-enrique-arriaga-murillo-288b7a1b1">Write to me on LinkedIn</a></div></footer>
+<script>{
+const f=v=>(v<0?"-":"")+"$"+Math.abs(v).toLocaleString("en-US",{minimumFractionDigits:2});
+const show=(id,d,m)=>document.getElementById(id).innerHTML=d.map(([n,v,k])=>`<div class="row ${k||""}"><span>${n}</span><b>${f(v)}</b><div class="bar" style="width:${Math.abs(v)/m*100}%"></div></div>`).join("");
+show("c",[["In the books before the close",52900,"t"],["October expense",-12010,"t"],["Correction of the insurance term, on hold",-2100],["Software without invoice, on hold",-600],["Correct balance on the schedule",38190,"t"]],52900);
+show("h",[["G&amp;A",2504],["Sales",-663],["Operations",1753],["Product",2504],["Marketing",1905]],2504);
+}</script></body></html>
