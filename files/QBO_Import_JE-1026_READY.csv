@@ -1,0 +1,15 @@
+Journal No.,Journal Date,Account Name,Debits,Credits,Description,Name,Class
+JE-1026-AMT,10/31/2026,Cyber Insurance,800.00,,"October 2026 prepaid amortization - Cyber Insurance, G&A: Harrowgate Mutual 800",,G&A
+JE-1026-AMT,10/31/2026,Property Insurance,1400.00,,"October 2026 prepaid amortization - Property Insurance, Operations: Fernway Property Insurance 1,400",Fernway Property Insurance,Operations
+JE-1026-AMT,10/31/2026,Software,1800.00,,"October 2026 prepaid amortization - Software, Sales: Tallybird CRM 1,800",,Sales
+JE-1026-AMT,10/31/2026,Software,360.00,,"October 2026 prepaid amortization - Software, Product: Pixelroot 360",,Product
+JE-1026-AMT,10/31/2026,Software,450.00,,"October 2026 prepaid amortization - Software, Marketing: Mailfinch 450",,Marketing
+JE-1026-AMT,10/31/2026,Trade Fairs,7200.00,,"October 2026 prepaid amortization - Trade Fairs, Marketing: Makers Trade Fair 7,200",Makers Trade Fair,Marketing
+JE-1026-AMT,10/31/2026,Prepaid Expenses,,12010.00,October 2026 prepaid amortization - total of 6 schedule items,,
+JE-1026-INS,10/31/2026,Health Insurance,2504.00,,"October 2026 health & dental accrual - G&A: 2 member(s) - EMP-001 Elena Marsh, EMP-002 Tobias Wren",,G&A
+JE-1026-INS,10/31/2026,Health Insurance,1905.00,,"October 2026 health & dental accrual - Sales: 2 member(s) - EMP-003 Priya Holt, EMP-004 Marcus Vane",,Sales
+JE-1026-INS,10/31/2026,Health Insurance,1753.00,,"October 2026 health & dental accrual - Operations: 2 member(s) - EMP-006 Ines Calder, EMP-007 Felix Thorne",,Operations
+JE-1026-INS,10/31/2026,Health Insurance,2504.00,,"October 2026 health & dental accrual - Product: 2 member(s) - EMP-009 Dario Finch, EMP-010 Lena Voss",,Product
+JE-1026-INS,10/31/2026,Health Insurance,1905.00,,"October 2026 health & dental accrual - Marketing: 2 member(s) - EMP-011 Colin Reed, EMP-012 Maya Stroud",,Marketing
+JE-1026-INS,10/31/2026,Health Insurance,,2568.00,Retro adjustment on CRH-1026-774 - EMP-005 Owen Lark (08/01/2026 to 09/30/2026),,Sales
+JE-1026-INS,10/31/2026,Accrued Health Insurance,,8003.00,"Cobalt Ridge Health invoice CRH-1026-774, October 2026 coverage, amount due 8,003.00 (reverse when the bill is entered in AP)",,
